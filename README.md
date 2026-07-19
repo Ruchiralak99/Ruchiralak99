@@ -94,7 +94,7 @@ I build software that helps businesses grow through modern web technologies, sca
 ### 💎 Gem Marketplace
 A modern marketplace platform featuring seller verification, auctions, secure transactions and premium UI.
 
-`Next.js` `Laravel` `Prisma` `MySQL`
+`Next.js` `Prisma` `MySQL`
 
 </td>
 <td width="50%">
@@ -102,7 +102,7 @@ A modern marketplace platform featuring seller verification, auctions, secure tr
 ### 🚗 Auto Arena
 Vehicle marketplace with advanced inventory management and responsive user experience.
 
-`Laravel` `Tailwind CSS` `MySQL`
+`Wordpress` 
 
 </td>
 </tr>
@@ -148,10 +148,10 @@ Custom WordPress & WooCommerce websites for business growth.
 
 ## 📈 GitHub Analytics
 
-<p align="center">
+<!-- <p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ruchiralak99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ruchiralak99&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+</p> -->
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ruchiralak99&theme=tokyonight&hide_border=true"/>
@@ -165,15 +165,7 @@ Custom WordPress & WooCommerce websites for business growth.
 <img src="https://github-profile-trophy.vercel.app/?username=Ruchiralak99&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8" />
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" />
 
-## 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Ruchiralak99/Ruchiralak99/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
-> ℹ️ **Setup note:** the snake animation above needs a one-time GitHub Action in your `Ruchiralak99/Ruchiralak99` repo. If it isn't showing yet, add [Platane/snk](https://github.com/Platane/snk) to your repo's `.github/workflows/` — takes 2 minutes, then it auto-updates daily.
 
 ## 🎯 Current Focus
 
