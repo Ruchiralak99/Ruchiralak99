@@ -2,238 +2,179 @@
 <!--                     RUCHIRA LAKSHAN                        -->
 <!-- ========================================================= -->
 
-<div align="center">
+<p align="center">
+  <img src="https://media.licdn.com/dms/image/v2/D5616AQHqcyRON_ybIQ/profile-displaybackgroundimage-shrink_350_1400/B56Z9XCDHpKcAU-/0/1783871582986?e=1785974400&v=beta&t=dZEJApBfNmIolvpjo4ZGHNT8-7RkSyKtqdlBUFkftjo" width="100%" alt="Ruchira Lakshan Banner" />
+</p>
 
-<img src="https://media.licdn.com/dms/image/v2/D5616AQHqcyRON_ybIQ/profile-displaybackgroundimage-shrink_350_1400/B56Z9XCDHpKcAU-/0/1783871582986?e=1785974400&v=beta&t=dZEJApBfNmIolvpjo4ZGHNT8-7RkSyKtqdlBUFkftjo" width="100%" />
+<h1 align="center">
+Hey, I'm Ruchira Lakshan 👋
+</h1>
 
-<br/>
+<h3 align="center">
+Full-Stack Developer
+</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=750&lines=Building+Modern+Web+Applications+%F0%9F%9A%80;Laravel+%2B+React%2FNext.js+Developer;Crafting+Scalable+SaaS+%26+Marketplaces;Turning+Ideas+Into+Real+Businesses" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;Laravel+Developer;React+%26+Next.js+Developer;Creating+Business+Software" />
+</p>
 
-<br/><br/>
+<p align="center">
+Building scalable web applications, modern business platforms and digital experiences with clean architecture and exceptional user experiences.
+</p>
 
-<a href="https://ruchiralakshan-portfolio-2026.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/ruchira-lakshan-/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/Ruchiralak99">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="mailto:ruchiralakshan77@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<p align="center">
+<a href="https://ruchiralakshan-portfolio-2026.vercel.app/">Portfolio</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/ruchira-lakshan-/">LinkedIn</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/Ruchiralak99">GitHub</a>
+</p>
 
-<br/><br/>
+---
 
-<img src="https://komarev.com/ghpvc/?username=Ruchiralak99&label=Profile%20Views&color=3B82F6&style=flat-square" alt="Profile Views" />
+# 🚀 About Me
 
-</div>
+I build software that helps businesses grow through modern web technologies, scalable architecture and intuitive user experiences.
 
-<br/>
+- 💻 Full-Stack Web Development
+- ⚡ Business Automation Systems
+- 🎨 Modern Responsive Interfaces
+- 🚀 Performance & Scalability Focus
 
-## 🚀 About Me
+---
 
-I build software that helps businesses grow — through clean architecture, scalable systems and interfaces people actually enjoy using.
+# 💼 What I Build
 
-```javascript
-const ruchira = {
-  role: "Full-Stack Developer",
-  location: "Sri Lanka 🇱🇰",
-  stack: ["Laravel", "React", "Next.js", "TypeScript", "PHP", "Node.js"],
-  focus: ["SaaS Platforms", "Marketplaces", "Business Automation"],
-  currentlyExploring: "AI-powered integrations",
-  funFact: "I turn coffee into clean, scalable code ☕️"
-};
-```
+- SaaS Applications
+- Marketplace Platforms
+- Business Management Systems
+- Company Websites
+- Admin Dashboards
+- REST APIs
 
-<br/>
+---
 
-## 💼 What I Build
+# 🛠 Tech Stack
 
-<table align="center">
-<tr>
-<td align="center" width="33%">🛒<br/><b>SaaS & Marketplace<br/>Platforms</b></td>
-<td align="center" width="33%">📊<br/><b>Admin Dashboards<br/>& REST APIs</b></td>
-<td align="center" width="33%">🏢<br/><b>Business Automation<br/>Systems</b></td>
-</tr>
-<tr>
-<td align="center" width="33%">🌐<br/><b>Company & Agency<br/>Websites</b></td>
-<td align="center" width="33%">🛍️<br/><b>Shopify & WordPress<br/>Storefronts</b></td>
-<td align="center" width="33%">⚡<br/><b>Performance-First<br/>Web Apps</b></td>
-</tr>
-</table>
+### Frontend
 
-<br/>
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,html,css,js" />
+</p>
 
-## 🛠 Tech Stack
+### Backend
 
-<div align="center">
+<p>
+<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express" />
+</p>
 
-**Frontend**
-<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+### Database
 
-<br/><br/>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,prisma" />
+</p>
 
-**Backend**
-<br/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+### Tools
 
-<br/><br/>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,postman" />
+</p>
 
-**Database**
-<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+---
 
-<br/><br/>
-
-**Tools & DevOps**
-<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-
-</div>
-
-<br/>
-
-## ⭐ Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
+# ⭐ Featured Projects
 
 ### 💎 Gem Marketplace
-A modern marketplace platform with seller verification, auctions, secure transactions and a premium UI.
 
-`Next.js` `Laravel` `Prisma` `MySQL`
+A modern marketplace platform featuring seller verification, auctions, secure transactions and premium UI.
 
-</td>
-<td width="50%" valign="top">
+**Tech:** Next.js • Laravel • Prisma • MySQL
+
+---
 
 ### 🚗 Auto Arena
-Vehicle marketplace with advanced inventory management and a fully responsive experience.
 
-`Laravel` `Tailwind CSS` `MySQL`
+Vehicle marketplace with advanced inventory management and responsive user experience.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Tech:** Laravel • Tailwind CSS • MySQL
+
+---
 
 ### 🌐 Aussie Website Partners
+
 Business platform focused on lead management and workflow automation.
 
-`Laravel` `PHP` `MySQL`
+**Tech:** Laravel • PHP • MySQL
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### 🛍 Shopify Custom Themes
-Performance-first Shopify storefront development with modern, conversion-focused design.
 
-`Shopify Liquid` `JavaScript`
+Performance-first Shopify storefront development with modern design.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Tech:** Shopify Liquid • JavaScript
+
+---
 
 ### 🌍 Portfolio Website
-Personal portfolio showcasing my work, built for speed and clean UX.
 
-`Next.js` `Tailwind CSS`
+Personal portfolio built with Next.js and Tailwind CSS.
 
-</td>
-<td width="50%" valign="top">
+**Tech:** Next.js • Tailwind CSS
+
+---
 
 ### ⚡ WordPress Solutions
-Custom WordPress & WooCommerce builds tailored for business growth.
 
-`WordPress` `WooCommerce`
+Custom WordPress & WooCommerce websites for business growth.
 
-</td>
-</tr>
-</table>
+**Tech:** WordPress • WooCommerce
 
-<br/>
+---
 
-## 📈 GitHub Analytics
+# 📈 GitHub Analytics
 
-<div align="center">
+<p align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ruchiralak99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ruchiralak99&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ruchiralak99&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<br/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ruchiralak99&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img src="https://streak-stats.demolab.com?user=Ruchiralak99&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
 
-<br/>
+<p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ruchiralak99&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" />
+<img src="https://streak-stats.demolab.com?user=Ruchiralak99&theme=tokyonight&hide_border=true"/>
 
-</div>
+</p>
 
-<br/>
+<p align="center">
 
-## 🐍 Contribution Snake
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ruchiralak99&theme=tokyo-night&hide_border=true"/>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Ruchiralak99/Ruchiralak99/output/github-contribution-grid-snake-dark.svg" width="90%" />
-</div>
+</p>
 
-<sub align="center">✨ Runs via a scheduled GitHub Action — see setup note at the bottom.</sub>
+---
 
-<br/>
+# 🎯 Current Focus
 
-## 🎯 Current Focus
+- Building scalable Laravel applications
+- Developing modern React & Next.js interfaces
+- Exploring AI integrations
+- Improving software architecture
 
-- 🏗️ Building scalable Laravel applications
-- ⚛️ Developing modern React & Next.js interfaces
-- 🤖 Exploring AI integrations
-- 📐 Improving software architecture & system design
+---
 
-<br/>
+# 🌐 Let's Connect
 
-## 🌐 Let's Connect
+- 🌍 Portfolio — https://ruchiralakshan-portfolio-2026.vercel.app/
+- 💼 LinkedIn — https://www.linkedin.com/in/ruchira-lakshan-/
+- 📧 Email — ruchiralakshan77@gmail.com
 
-<div align="center">
+---
 
-<a href="https://ruchiralakshan-portfolio-2026.vercel.app/">
-  <img src="https://img.shields.io/badge/🌍_Portfolio-3B82F6?style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/ruchira-lakshan-/">
-  <img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge" />
-</a>
-<a href="mailto:ruchiralakshan77@gmail.com">
-  <img src="https://img.shields.io/badge/📧_Email-D14836?style=for-the-badge" />
-</a>
+<p align="center">
 
-<br/><br/>
+Building software that creates real business value.
 
-<i>Building software that creates real business value.</i>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:3B82F6&height=120&section=footer" width="100%" />
-
-</div>
+</p>
