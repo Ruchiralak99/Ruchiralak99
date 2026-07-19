@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:8B5CF6&height=220&section=header&text=Ruchira%20Lakshan&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Laravel%20%26%20React%2FNext.js&descAlignY=55&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://media.licdn.com/dms/image/v2/D5616AQHqcyRON_ybIQ/profile-displaybackgroundimage-shrink_350_1400/B56Z9XCDHpKcAU-/0/1783871582986?e=1785974400&v=beta&t=dZEJApBfNmIolvpjo4ZGHNT8-7RkSyKtqdlBUFkftjo" width="100%" />
 
 <br/>
 
